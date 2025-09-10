@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-RatekeeperApplication<ratekeeper>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.shambhu.ratekeeper.RatekeeperApplication",
+            "projectName": "ratekeeper",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
